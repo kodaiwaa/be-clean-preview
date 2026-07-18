@@ -1,0 +1,47 @@
+/* v4: 写真の余白、書体、色の温度を整えるための上書き */
+:root { --ink:#253138; --blue:#3f6f7d; --green:#5f776a; --mist:#f1f5f4; --paper:#fbfaf6; --line:#d6ddda; --warm-accent:#b6a47d; }
+body { background:var(--paper); }
+.hero-photo img { filter:saturate(.92) contrast(1.02); }
+.hero-shade { background:rgba(25,38,36,.24); }
+.hero::after { display:none; }
+.hero-location,.section-number,.contact-kicker,.header-meta,.price-label,.price-row strong,.service-item > span,.service-item strong,.flow-list span,.plans-grid strong,.site-footer p { font-family:"Noto Sans JP",sans-serif; letter-spacing:0; }
+.hero-location,.section-number,.contact-kicker { font-size:12px; font-weight:600; }
+.header-meta { letter-spacing:0; }
+.header-meta a,.price-row strong { font-variant-numeric:tabular-nums; }
+.hero h1,.intro h2,.section-head h2,.price-intro h2,.flow-layout h2,.company-layout h2,.contact-layout h2,.service-item h3,.flow-list h3 { font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif; letter-spacing:0; }
+.hero h1 { font-weight:500; }
+.intro h2 { font-size:clamp(38px,4.2vw,58px); }
+.section-head h2 { font-size:clamp(32px,3.2vw,44px); }
+.price-intro h2 { font-size:clamp(38px,3.9vw,52px); }
+.flow-layout h2,.contact-layout h2 { font-size:clamp(38px,4.1vw,56px); }
+.section-number { color:var(--green); }
+.service-section { background:var(--mist); }
+.plans-section { background:#eef1ea; }
+.service-item strong { color:var(--blue); }
+.flow-section { color:var(--ink); background:#e9efed; }
+.flow-layout .section-number,.flow-list span { color:var(--green); }
+.flow-list { border-color:var(--line); }
+.flow-list li+li { border-color:var(--line); }
+.flow-list p { color:var(--quiet); }
+.room-stills { display:grid; grid-template-columns:32% 1fr; gap:30px; align-items:end; margin-top:78px; }
+.room-photo { margin:0; overflow:hidden; background:#e7ece8; }
+.room-photo-small { aspect-ratio:3 / 4; margin-bottom:64px; }
+.room-photo-main { aspect-ratio:16 / 9; }
+.room-photo img { width:100%; height:100%; object-fit:cover; transition:transform .7s ease; }
+.room-photo-main img { object-position:center 54%; }
+.room-photo:hover img { transform:scale(1.025); }
+.company-address { min-height:335px; display:flex; flex-direction:column; justify-content:center; padding:48px; color:var(--ink); background:#e9efed; transition:background .25s ease; }
+.company-address:hover { background:#dfe8e3; }
+.company-address span { color:var(--green); font-size:15px; font-weight:600; }
+.company-address strong { margin:4px 0 40px; font-family:"Zen Kaku Gothic New","Noto Sans JP",sans-serif; font-size:clamp(58px,7vw,88px); font-weight:500; line-height:1; }
+.company-address em { align-self:flex-start; padding-bottom:4px; border-bottom:1px solid var(--ink); font-size:13px; font-style:normal; font-weight:600; }
+.contact-section { background:var(--blue); }
+.contact-choices small { font-family:"Noto Sans JP",sans-serif; letter-spacing:0; }
+.plans-grid strong { color:var(--green); font-variant-numeric:tabular-nums; }
+.hero-caption { font-family:"Noto Sans JP",sans-serif; letter-spacing:0; }
+.room-photo-small { border-bottom:3px solid var(--warm-accent); }
+@media (max-width:800px) {
+  .room-stills { grid-template-columns:1fr 1.34fr; gap:14px; margin-top:48px; }
+  .room-photo-small { margin-bottom:36px; }
+  .company-address { min-height:245px; padding:34px; }
+}
