@@ -53,6 +53,7 @@ body { background:var(--paper); }
 .contact-section { background:var(--blue); }
 .contact-choices small { font-family:"Noto Sans JP",sans-serif; letter-spacing:0; }
 .plans-grid strong { color:var(--green); font-variant-numeric:tabular-nums; }
+.plans-grid { grid-template-columns:repeat(2,1fr); max-width:520px; }
 .hero-caption { font-family:"Noto Sans JP",sans-serif; letter-spacing:0; }
 .room-photo-small { border-bottom:3px solid var(--warm-accent); }
 .showcase-section { background:#fff; }
